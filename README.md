@@ -1,2 +1,2 @@
-# Andros-gtc-ia
+# gtc-ia
 Gtb ia local 
